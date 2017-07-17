@@ -2,6 +2,7 @@
 
 My project is an app called RateMyFriend. That's its name for now, because I don't want to worry too much about the name.
 
+Seriously considering changing Friends to Fans, or the other way around. Or Stars.
 # RateMyFriend
 
 This is an app to meet people near you.
@@ -16,9 +17,9 @@ Most modern apps to meet people are disliked:
 
 ## RateMyFriend's Solution (High-level description of solution)
 
-With RateMyFriend, users can create their own FriendProfile. A FriendProfile consists of a nickname, photos, bio, location, a list of fans, and a list of FriendProfiles that the user likes. The photos will come from the Facebook API, while the location will use device location (but very approximated - care will be taken to protect privacy).
+With RateMyFriend, users can create their own FriendProfile. A FriendProfile consists of a user's nickname, photos, bio, location, and fans (and a private list of FriendProfiles that the user's a fan of). The photos will come from the Facebook API, while the location will use device location (but very approximated - care will be taken to protect privacy).
 
-As users connect with each other, they can become "Fans" of their FriendProfiles! Every Fan you gain earns you a FriendPoint. Here we come to the reason it's called RateMyFriend - it is literally a popularity contest. The more FriendPoints you have, the more instant gratification.
+As users connect with each other, they can become "Fans" of each other's FriendProfiles! Every Fan you gain earns you a FriendPoint. Here we come to the reason it's called RateMyFriend - it is literally a popularity contest. The more FriendPoints you have, the more instant gratification.
 
 How do you flaunt your friend power? The main attraction will be the Friend Map - a Google Map populated with all of the FriendProfiles! Each profile is displayed on the map as a star. The more friend power, the more impressive the star.
 
@@ -65,14 +66,14 @@ The anonymous profile cannot view FriendProfiles, but they will be able to see a
 ## The User's Goals (Come up with 3)
 
 The user can might expect to:
-* Feel good about their FriendProfile (hopefully not bad!)
-* Feel a sense of community by the number of FriendProfiles in their area
-* Find a friend or date
+* Feel good about their FriendProfile (by creating a profile for others to become Fans of!)
+* Feel a sense of community by the number of FriendProfiles in their area (by seeing a rendering of the FriendMap)
+* Find a friend or date (By becoming close fans with others!)
 * Make other people feel good about their FriendProfile
 
 
 
-# Todo:
+# Completed todo list
 <From Assignment >
 Visit programmable web and research an API that might interest you. If you can't find an API of interest, search the web for an API for a domain of interest
 In your GitHub wiki, create a web page called Project

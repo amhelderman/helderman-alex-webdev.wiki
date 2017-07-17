@@ -1,7 +1,7 @@
 # Project
 
 My project is an app called RateMyFriend. That's its name for now, because I don't want to worry too much about the name.
-
+f
 Seriously considering changing Friends to Fans, or the other way around. Or Stars.
 # RateMyFriend
 

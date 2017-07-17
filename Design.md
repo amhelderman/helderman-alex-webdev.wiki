@@ -1,9 +1,10 @@
 # TODO
 Using a UML tool, create a class diagram that captures users, domain objects, and relations between users and domain objects. Here are some free UML tools
-Visual Paradigm
-Lucid Chart
-UMLet
-Violet UML
+* Visual Paradigm
+* Lucid Chart
+* UMLet
+* Violet UML
+
 Class diagram should include
 Cardinality
 Class(es) modeling user(s)
@@ -15,3 +16,5 @@ A relation between users
 A relation between domain objects
 A relation between users and domain objects
 Embed the UML diagram in your Design wiki page providing a description of your design
+
+

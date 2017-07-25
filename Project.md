@@ -23,12 +23,12 @@ It is complicated to plan life changes, and as a result, many people don't. It's
 Using the Google Maps API to render maps, the Zillow API to show apartments/homes, and the Glassdoor/Monster API to show jobs, we can allow users to create scenarios to keep track of the possibilities.
 
 
-## LifeGoals Domain Objects (3 Possible domain objects)
+## LifeGoals Domain Objects
 
 The Domain objects used are:
-* The LifeGoals-customized Google Map (possibly contain other user's anonymous lifeGoals)
-* The LifeGoals which contain:
-  * Glassdoor Job Openings
+* A user-owned LifeGoal Map Object containing:
+ * The LifeGoal Objects which contain:
+  * Glassdoor Job Openings Objects
   * Zillow Apartment Listings
 
 

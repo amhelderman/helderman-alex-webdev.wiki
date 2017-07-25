@@ -6,11 +6,11 @@ My project is an app called LifeGoals.
 
 LifeGoals helps you plan your next life change by creating job - housing scenarios.
 
-Users begin on the maps page. To create a LifeGoal, they can click anywhere in the world (or USA if my APIs only support that). Then, a sidebar of jobs in that area pops up. Users can filter, but eventually they will choose one.
+Users begin on the maps page. To create a LifeGoal, they can click anywhere in the world (or USA if my APIs only support that). Then, a sidebar of jobs in that area pops up to help the user select an enticing job listing.
 
 A pinpoint on the map will show their new job's location. A new sidebar appears, showing housing search results for places near the job's location.
 
-After users select a job and an apartment, they can view details or share their LifeGoal.
+After users select a job and an apartment, they can view details, apply to the job/apartment, or share their LifeGoal.
 
 ## Let's take the hassle out of planning your next big step.
 
@@ -53,5 +53,6 @@ Anonymous profiles can create a lifeGoal, but it cannot be saved until they log 
 
 The user can might expect to:
 * Create a life goal to fantasize about a scenario
-* Track the status of their job listings and apartment listings
 * Make many life goals to compare.
+* Apply to the job/apartment listings.
+* Track the status of their job listings and apartment listings

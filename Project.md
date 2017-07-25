@@ -4,7 +4,7 @@ My project is an app called LifeGoals.
 
 # LifeGoals
 
-LifeGoals helps you plan your next life change, or create fantasy scenarios.
+LifeGoals helps you plan your next life change by creating job - housing scenarios.
 
 Users begin on the maps page. To create a LifeGoal, they can click anywhere in the world (or USA if my APIs only support that). Then, a sidebar of jobs in that area pops up. Users can filter, but eventually they will choose one.
 

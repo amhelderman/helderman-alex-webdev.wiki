@@ -26,19 +26,19 @@ Using the Google Maps API to render maps, the Zillow API to show apartments/home
 ## LifeGoals Domain Objects
 
 The Domain objects used are:
-* The users
-* A user-owned LifeGoal Map Object containing:
-  * The LifeGoal Objects which contain:
-    * Glassdoor Job Openings Objects
-    * Zillow Apartment Listings
+* Many users
+* Many user-owned GoalMap objects containing:
+  * multiple LifeGoal objects which contain:
+    * one Glassdoor Job opening objects
+    * one Zillow Apartment listing object
 
 
 
 ## User, DOM Relationships
 
-Each user has one LifeGoals map.
+Each user has one GoalMap.
 
-The LifeGoals map contains all of their LifeGoals.
+The GoalMap contains all of their LifeGoals.
 
 Each LifeGoal contains one Job Listing, and one Housing Listing.
 

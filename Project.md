@@ -27,9 +27,9 @@ Using the Google Maps API to render maps, the Zillow API to show apartments/home
 
 The Domain objects used are:
 * A user-owned LifeGoal Map Object containing:
- * The LifeGoal Objects which contain:
-  * Glassdoor Job Openings Objects
-  * Zillow Apartment Listings
+  * The LifeGoal Objects which contain:
+    * Glassdoor Job Openings Objects
+    * Zillow Apartment Listings
 
 
 

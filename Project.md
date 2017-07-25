@@ -4,50 +4,53 @@ My project is an app called LifeGoals.
 
 # LifeGoals
 
-This is an app to meet people near you.
+LifeGoals helps you plan your next life change, or create fantasy scenarios.
 
-This app uses browser geolocation, the Facebook API, and Google Maps API to create a map of people around you, to usher in the golden age of social media.
+Users begin on the maps page. To create a LifeGoal, they can click anywhere in the world (or USA if my APIs only support that). Then, a sidebar of jobs in that area pops up. Users can filter, but eventually they will choose one.
 
-## The Problem with Meeting People (Problem Statement)
+A pinpoint on the map will show their new job's location. A new sidebar appears, showing housing search results for places near the job's location.
 
-Most modern apps to meet people are disliked:
-* They focus on dating or hookups.
-* They shy away from allowing users to find others in their area (sometimes understandable).
+After users select a job and an apartment, they can view details or share their LifeGoal.
 
-## LifeGoals Solution (High-level description of solution)
+## Let's take the hassle out of planning your next big step.
+
+Normally people need to use multiple services to determine where they'll go. Apartment sites, job sites - none of them do it all.
+
+It is complicated to plan life changes, and as a result, many people don't. It's complicated because wherever people go, they'll need income, shelter, etc.
+
+## LifeGoal's Solution
+
+Using the Google Maps API to render maps, the Zillow API to show apartments/homes, and the Glassdoor/Monster API to show jobs, we can allow users to create scenarios to keep track of the possibilities.
 
 
-# Note about Location Privacy
-
-
-
-
-## LifeGoalsDomain Objects (3 Possible domain objects)
+## LifeGoals Domain Objects (3 Possible domain objects)
 
 The Domain objects used are:
-* The FriendProfiles
-* The FriendMap
-* The Facebook Photos
+* The LifeGoals-customized Google Map (possibly contain other user's anonymous lifeGoals)
+* The LifeGoals which contain:
+** Glassdoor Job Openings
+** Zillow Apartment Listings
+
+
 
 ## User, DOM Relationships
 
+Each user has one LifeGoals map.
+
+The LifeGoals map contains all of their LifeGoals.
+
+Each LifeGoal contains one Job Listing, and one Housing Listing.
 
 
 ## The User Role
 
-There is only one kind of user - the basic user who can construct their own FriendProfile.
+There is only one kind of user - a lifeGoalee. That's because the only one preventing your lifeGoals - is yourself.
 
-The anonymous profile cannot view FriendProfiles, but they will be able to see a confuzzled rendering of the FriendMap, given a location. This is really just to get them to join.
+Anonymous profiles can create a lifeGoal, but it cannot be saved until they log in.
 
 ## The User's Goals (Come up with 3)
 
 The user can might expect to:
-* Feel good about their FriendProfile (by creating a profile for others to become Fans of!)
-* Feel a sense of community by the number of FriendProfiles in their area (by seeing a rendering of the FriendMap)
-* Find a friend or date (By becoming close fans with others!)
-* Make other people feel good about their FriendProfile
-
-
-Note:
-
-Seriously considering changing Friends to Fans, or the other way around. Or Stars.
+* Create a life goal to fantasize about a scenario
+* Track the status of their job listings and apartment listings
+* Make many life goals to compare.

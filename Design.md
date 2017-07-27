@@ -1,3 +1,5 @@
+![LifeGoalsUML](https://github.com/amhelderman/helderman-alex-webdev/raw/master/project/LifeGoals.png)
+
 # TODO
 Using a UML tool, create a class diagram that captures users, domain objects, and relations between users and domain objects. Here are some free UML tools
 * Visual Paradigm

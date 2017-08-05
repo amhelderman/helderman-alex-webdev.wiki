@@ -7,3 +7,8 @@ The other DOM is the FriendMap, which will be an aggregate of all FriendProfiles
 I created two pages that demonstrate parts of the API I am using, although they don't fulfill all the requirements of the proof of concept. The reason is that the search and details page is going to be one of the last steps of experimentation, and I haven't gotten to it.
 
 The search will be conducted based on user locations, so it is the last thing I can implement after implementing the Google Maps API and the Facebook user photos API.
+
+
+The Facebook API testing is located at [https://helderman-alex-webdev.herokuapp.com/experiments/](https://helderman-alex-webdev.herokuapp.com/experiments/)
+
+The google maps testing API is located at [https://helderman-alex-webdev.herokuapp.com/project/](https://helderman-alex-webdev.herokuapp.com/project/)

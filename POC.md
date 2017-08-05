@@ -12,3 +12,5 @@ The search will be conducted based on user locations, so it is the last thing I 
 The Facebook API testing is located at [https://helderman-alex-webdev.herokuapp.com/experiments/](https://helderman-alex-webdev.herokuapp.com/experiments/)
 
 The google maps testing API is located at [https://helderman-alex-webdev.herokuapp.com/project/](https://helderman-alex-webdev.herokuapp.com/project/)
+
+However, I haven't added my google API key to it yet, so it won't display.

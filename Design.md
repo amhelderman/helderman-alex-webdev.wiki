@@ -1,4 +1,4 @@
-![LifeGoalsUML](https://github.com/amhelderman/helderman-alex-webdev/raw/master/project/LifeGoals.png)
+![RateMyFriend Diagram is not rendering...](https://github.com/amhelderman/helderman-alex-webdev/raw/master/project/RateMyFriend.png)
 
 # TODO
 Using a UML tool, create a class diagram that captures users, domain objects, and relations between users and domain objects. Here are some free UML tools

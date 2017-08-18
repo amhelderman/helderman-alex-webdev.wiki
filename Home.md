@@ -1,42 +1,25 @@
-# Project
+# Who is Alex Helderman?
 
-My project is an app called RateMyFriend.
+I am a part-time graduate student at Northeastern University, but I also work as a software engineer nearby.
 
-# RateMyFriend
+In my undergraduate studies, my projects included building a processor on an FPGA (in a few ways), prototyping assistive embedded devices for the Deaf, studying how to best create an interactive exhibit to educate the public about right whales.
 
-RateMyFriend is a social media side where its users profiles are the center of attention! We combine user geolocation maps with fun simple profiles filled with interests and photos.
+My experiences in the workplace have taught me a lot about how to best develop software for a variety of uses. As for web-related work, I've worked with some legacy server-side programs, but also fine-tuning the UI.
 
-**However**, the coolest part about RateMyFriend is anonymously rating your friends in certain attributes, and seeing your own coolness points increase! See how reliable, cool, fun, or good-looking you are! Watch as your coolness-radius increases on the Friendmap! Spend hours checking out other profiles from around the world, and secretly enforce your opinion of them!
+# What is this Repository?
 
-## RateMyFriend Domain Objects
+This repository is hosted on a heroku site. Its purpose is to implement web development exercises for my web development course. 
 
-The domain objects are FriendProfiles, Facebook Photos, Primal Interests, and the FriendMap.
+# How can I access the website?
 
-## User, DOM Relationships
+## The heroku-hosted website can be found here:
 
-Each user has one FriendProfile.
+[https://helderman-alex-webdev.herokuapp.com/](https://helderman-alex-webdev.herokuapp.com/)
 
-Users can follow other users.
+## The project website can be found here:
 
-A FriendProfile contains Photos and Interests.
+[https://helderman-alex-webdev.herokuapp.com/project/](https://helderman-alex-webdev.herokuapp.com/project/)
 
-The FriendMap contains FriendProfiles.
+## The assignments can be found here:
 
-Interests can be contained by many FriendProfiles.
-
-Please see the Design UML diagram for more description.
-
-
-## The User Role
-
-There is only one kind of user - a Friend! 
-
-## The User's Goals (Come up with 3)
-
-The user can might expect to:
-* Rate their friends on their attributes anonymously!
-* Create their own profile and be rated by friends and strangers based on your profile!
-* Find other cool people near you, or people very far away!
-* Find other people based on your interests!
-* Find a date!
-* See their coolness radius grow!
+[https://helderman-alex-webdev.herokuapp.com/assigment/](https://helderman-alex-webdev.herokuapp.com/assigment/)

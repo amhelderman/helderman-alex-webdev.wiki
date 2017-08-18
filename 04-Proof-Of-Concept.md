@@ -1,9 +1,12 @@
 
+Play with Google Maps API:
+https://helderman-alex-webdev.herokuapp.com/project/#!/experiment1
 
-The RateMyFriends idea uses the Facebook API to create FriendProfiles, the main DOM.
+Play with Primal Interests API:
+
+https://helderman-alex-webdev.herokuapp.com/project/#!/experiment2:car
 
 
-< TODO: Insert updated description here >
 
 
 

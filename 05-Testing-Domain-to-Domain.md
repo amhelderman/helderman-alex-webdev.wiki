@@ -10,5 +10,15 @@ One FriendProfile contains many Photos.
 
 # Domain-to-Domain Relationship #2 - FriendProfiles Contain Interests
 Many FriendProfiles contain many Interests, contained by many FriendProfiles.
+This is distinct from the user-to-domain relation, because the FriendProfiles **contain** the interests.
 
-## To add interests to your profile:
+## To add interests to a FriendProfile:
+* Log in as any user (alice/alice).
+* Go to the FriendProfile page by clicking on the Go To Profile button, or clicking the Profile button on navbar.
+* Type in a little bit about Alice into her bio. Then press the Generate Interests button.
+
+
+# Domain-to-Domain Relationship #3 - FriendMap contains many FriendProfiles
+
+## To see this, 
+Go to the FriendMap. That's it.

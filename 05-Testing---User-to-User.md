@@ -1,4 +1,4 @@
-# The user-to-user relation is that users can follow other users.
+# The user-to-user relation - users can follow other users.
 
 ## To follow another user, do this:
 

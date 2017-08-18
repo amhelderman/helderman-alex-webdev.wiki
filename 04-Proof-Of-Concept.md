@@ -4,7 +4,7 @@ https://helderman-alex-webdev.herokuapp.com/project/#!/experiment1
 
 Play with Primal Interests API:
 
-https://helderman-alex-webdev.herokuapp.com/project/#!/experiment2:car
+https://helderman-alex-webdev.herokuapp.com/project/#!/experiment2/car
 
 
 

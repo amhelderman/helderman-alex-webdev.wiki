@@ -1,6 +1,6 @@
-The user-to-user relation is that users can follow other users.
+# The user-to-user relation is that users can follow other users.
 
-To follow another user, you will need to find them. To do this:
+## To follow another user, do this:
 
 * Go to the map / homepage by clicking the FriendMap link on the navbar.
 * Look at the map to find icons for profiles. Double click on the profile icon to see their profile.

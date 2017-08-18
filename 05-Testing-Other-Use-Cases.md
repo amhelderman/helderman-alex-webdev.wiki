@@ -1,4 +1,12 @@
 
+# Use Case 0 - BONUS CASE:
+
+Congratulations, I have a special bonus use case for you.
+
+There is a special user hidden somewhere in the world. Your task is to find them.
+
+You might say their location is **zero**.
+
 # Other Use Case 1 - Browse the map to a different country to find someone new
 
 Become their friend. Enjoy the styling of the Google Map.

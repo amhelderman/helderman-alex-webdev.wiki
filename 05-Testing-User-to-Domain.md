@@ -1,4 +1,4 @@
-# One user-to-domain relationship is that users can select interests.
+# user-to-domain relationship #1 - users can select interests.
 
 ## To do this:
 * Log in as any user (alice/alice).
@@ -13,4 +13,5 @@ You can see more about these interests by clicking on their text (as opposed to 
 (Updating the interests doesn't quite make sense, so I haven't implemented it).
 You should be able to remove these interests by clicking the X. 
 
-# Another user-to-domain relationship is that users can load their Facebook photos, but CRUD operations on these are not available.
+# user-to-domain relationship #2 -users can load their Facebook photos
+but CRUD operations on these are not available.

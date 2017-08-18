@@ -1,3 +1,6 @@
+
+# Please right-click this image and view in a new tab for ultimate clarity.
+
 ![RateMyFriend Diagram is not rendering...](https://github.com/amhelderman/helderman-alex-webdev/raw/master/project/RateMyFriend.png)
 
     TODO

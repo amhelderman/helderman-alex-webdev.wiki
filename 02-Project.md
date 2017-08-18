@@ -4,11 +4,11 @@ My project is an app called RateMyFriend.
 
 # RateMyFriend
 
+RateMyFriend is a social media side where its users profiles are the center of attention! We combine user geolocation maps with fun simple profiles filled with interests and photos.
 
-## LifeGoal's Solution
+**However**, the coolest part about RateMyFriend is anonymously rating your friends in certain attributes, and seeing your own coolness points increase! See how reliable, cool, fun, or good-looking you are! Watch as your coolness-radius increases on the Friendmap! Spend hours checking out other profiles from around the world, and secretly enforce your opinion of them!
 
-
-## LifeGoals Domain Objects
+## RateMyFriend Domain Objects
 
 The domain objects are FriendProfiles, Facebook Photos, Primal Interests, and the FriendMap.
 
